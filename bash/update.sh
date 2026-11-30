@@ -1,6 +1,6 @@
 #!/bin/bash
 
-cd /workspaces/SYTB-3-LAB-Uebungen
+cd ..
 
 git pull
 git add .
