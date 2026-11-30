@@ -1,4 +1,4 @@
-Just trying to code a working disassembler because i want to learn assembly.
+Just trying to code a working disassembler.
 For educational purposes only.
 
 -Codevnew
